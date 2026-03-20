@@ -1,0 +1,40 @@
+.conteiner {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;  
+    background-color: var(--cor-secundaria-escura);
+    color: var(--cor-secundaria-clara);
+    width: 200px;
+    height: 125px;
+    border-radius: 5px;
+    gap: 10px;
+}
+
+.titulo {
+  font-size: var(--tamanho-base2);  
+}
+
+.conteinerBotoes {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.valor {
+    font-size: var(--tamanho-base2);
+}
+
+.botao {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--cor-secundaria-base);
+    color: var(--cor-secundaria-clara);
+    font-size: var(--tamanho-titulo);
+    width: 50px;
+    height: 40px;
+    border-radius: 10px;
+}

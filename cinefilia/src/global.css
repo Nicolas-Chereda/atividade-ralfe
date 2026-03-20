@@ -1,0 +1,33 @@
+:root {
+    --cor-primaria-clara: #3574F0;
+    --cor-primaria-base: #001d3d;
+    --cor-primaria-escura: #000814;
+    --cor-secundaria-clara: #e1e5f2;
+    --cor-secundaria-base: #6c757d;
+    --cor-secundaria-escura: #191C22;
+    --cor-terciaria-erro: #d90429;
+    --cor-terciaria-fundo: #000;
+    --fonte-base: "TASA Explorer", sans-serif;
+    --fonte-logo: "Limelight", sans-serif;
+    --tamanho-base1: 1rem;
+    --tamanho-base2: 1.3rem;
+    --tamanho-titulo: 2rem; 
+    --tamanho-logo1: 3rem;
+    --tamanho-logo2: 6rem;
+}
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body, input, textarea, button {
+    font-family: var(--fonte-base);
+    font-size: var(--tamanho-base1);
+}
+
+h1 {
+    font-family: var(--fonte-base);
+    font-size: var(--tamanho-titulo);
+}

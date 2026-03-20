@@ -1,0 +1,10 @@
+.conteiner {
+    background-color: var(--cor-secundaria-escura);
+    display: flex;
+    justify-content: center;
+    align-items: center;    
+}
+
+.titulo {
+    color: var(--cor-primaria-clara);
+}

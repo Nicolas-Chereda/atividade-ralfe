@@ -1,0 +1,28 @@
+.gridConteiner {
+    background-color: var(--cor-terciaria-fundo);
+    display: grid;
+    height: 100vh;
+    gap: 5px;
+    grid-template-columns: 175px 1fr;
+    grid-template-rows: 75px 1fr 30px;
+    grid-template-areas: 
+        'cabecalho cabecalho'
+        'lateral conteudo'
+        'rodape rodape';
+}
+
+header {
+    grid-area: cabecalho;
+}
+
+aside {
+    grid-area: lateral;
+}
+
+main {
+    grid-area: conteudo;
+}
+
+footer {
+    grid-area: rodape;
+}

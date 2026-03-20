@@ -1,0 +1,16 @@
+.conteiner {
+    background-color: var(--cor-primaria-escura);
+    display: flex;
+    justify-content: center;
+    align-items: center;    
+    background-image: url('../assets/imagens/fundoInicial.jpg');
+    background-size: cover;
+    background-position: top;  
+}
+
+.titulo {
+    color: var(--cor-secundaria-clara);
+    position: fixed;
+    top: 90px;
+    right: 20px;
+}

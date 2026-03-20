@@ -1,0 +1,60 @@
+.conteiner {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;    
+    background-color: var(--cor-secundaria-base);
+    border: 2px solid var(--cor-primaria-escura);
+    color: var(--cor-secundaria-clara);
+    border-radius: 5px;
+    width: 375px;
+}
+
+.conteinerRotulo {
+    display: flex;
+    justify-content: space-evenly;
+    width: 95%;
+    margin: 10px;
+}
+
+.conteinerCampos {
+    display: flex;
+    justify-content: space-evenly;
+    width: 95%;
+    margin-bottom: 10px;
+}
+
+.campo {
+    display: flex;
+    text-align: center;
+    color: var(--cor-primaria-escura);
+    width: 50px;
+    height: 35px;
+}
+
+.resultado {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--cor-secundaria-clara);
+    color: var(--cor-primaria-escura);
+    width: 50px;
+    height: 35px;
+}
+
+.conteinerBotao {
+    display: flex;
+    justify-content: space-between;
+    width: 95%;    
+    margin: 10px;
+}
+
+.botao {
+    background-color: var(--cor-secundaria-escura);
+    border: 2px solid var(--cor-primaria-clara);
+    color: var(--cor-secundaria-clara);
+    border-radius: 5px;
+    overflow: hidden;
+    width: 85px;
+    height: 35px;
+}
